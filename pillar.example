@@ -1,6 +1,7 @@
 httpwall:
-  channel: stable      # stable or beta
-  version: ""          # or "1.2.3" to pin
+  # channel: stable, or beta for pre-releases; version: "1.2.3" pins a version.
+  channel: stable
+  version: ""
   config: |
     [[listen]]
     address = "0.0.0.0:80"
