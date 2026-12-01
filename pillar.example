@@ -1,0 +1,6 @@
+httpwall:
+  channel: stable      # stable or beta
+  version: ""          # or "1.2.3" to pin
+  config: |
+    [[listen]]
+    address = "0.0.0.0:80"
